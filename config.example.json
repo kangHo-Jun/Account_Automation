@@ -1,0 +1,16 @@
+{
+    "credentials": {
+        "company_code": "YOUR_COMPANY_CODE",
+        "username": "YOUR_USERNAME",
+        "password": "YOUR_PASSWORD"
+    },
+    "urls": {
+        "login": "https://login.ecount.com/",
+        "payment_query_hash": "menuType=MENUTREE_000004&menuSeq=MENUTREE_002905&groupSeq=MENUTREE_000030&prgId=E040254&depth=4",
+        "deposit_report_hash": "menuType=MENUTREE_000001&menuSeq=MENUTREE_000069&groupSeq=MENUTREE_000010&prgId=E010403&depth=3"
+    },
+    "settings": {
+        "test_mode": true,
+        "headless_mode": false
+    }
+}
